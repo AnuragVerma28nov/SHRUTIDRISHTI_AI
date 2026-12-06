@@ -26,4 +26,5 @@ def home_screen():
             st.rerun() 
     
     st.divider()
+    
     home_footer()
